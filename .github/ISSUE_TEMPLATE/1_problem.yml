@@ -1,0 +1,43 @@
+name: Problem
+description: Something in oterm doesn't work.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Everyone can read this. Leave out passwords, keys, server names and private output.
+  - type: input
+    id: version
+    attributes:
+      label: oterm version
+      description: The About window shows it, and so does `oterm --version`.
+      placeholder: 1.0.1
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options:
+        - macOS
+        - Windows
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: system_version
+    attributes:
+      label: System version
+      placeholder: macOS 15.2, Windows 11, Ubuntu 24.04
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we repeat it?
+      placeholder: |
+        1. Open ...
+        2. Press ...
