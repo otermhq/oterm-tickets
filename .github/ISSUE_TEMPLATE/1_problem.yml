@@ -9,7 +9,7 @@ body:
     id: version
     attributes:
       label: oterm version
-      description: The About window shows it, and so does `oterm --version`.
+      description: In oterm, open Help > About oterm and click "Copy" beside the version. Paste only the first line.
       placeholder: 1.0.1
     validations:
       required: true
@@ -38,6 +38,9 @@ body:
     id: steps
     attributes:
       label: How can we repeat it?
+      description: Each step from opening oterm until it goes wrong. If you saw it only once, write what you were doing.
       placeholder: |
         1. Open ...
         2. Press ...
+    validations:
+      required: true
