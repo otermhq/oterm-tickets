@@ -25,8 +25,8 @@ You need a free GitHub account to open a ticket.
 One problem per ticket. These four let us find it:
 
 1. **What the problem is.** What happened, and what you expected instead. Copy the exact text of an error.
-2. **Your oterm version.** Open the About window and click "Copy" beside the version, or run
-   `oterm --version`. Leave out the line that starts with `base dir`: it can hold your user name.
+2. **Your oterm version.** In oterm, open Help > About oterm and click "Copy" beside the version, then
+   paste it into the ticket. Remove the line that starts with `base dir`: it can hold your user name.
 3. **Your system and its version,** such as macOS 15.2, Windows 11 or Ubuntu 24.04.
 4. **How to reproduce it.** Each step from opening oterm until it goes wrong, and whether it happens every
    time.
